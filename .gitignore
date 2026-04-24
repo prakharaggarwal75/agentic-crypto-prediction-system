@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+data/runtime_state.json
+*.pyc
+.DS_Store
+.env
